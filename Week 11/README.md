@@ -10,10 +10,14 @@ I created a health pack that gives the player 10 health when they touch it. I us
 **Script:** HealthPack.cs
 
 ### Task 2: Trap
-**Completed by:** To be added
+**Completed by:** Harrison Collier
+
+Added Trap.cs popup
 
 ### Task 3: Mana
-**Completed by:** To be added
+**Completed by:** Constantino Frangos
+
+Added Healthpack.cs
 
 ## Playthrough Video
 Video link will be added once all three tasks are completed.
