@@ -20,4 +20,6 @@ Added Trap.cs popup
 Added Healthpack.cs
 
 ## Playthrough Video
-Video link will be added once all three tasks are completed.
+
+https://github.com/user-attachments/assets/d0b1afe6-e25d-4a11-a71a-0872ba396a9a
+
