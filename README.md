@@ -1,8 +1,14 @@
-# Computer as a Medium - Week 13 Updates:
-Harrison C: Added Trap popup
+# Computer as a Medium - Week 13 Updates
 
-Erika B: Added Health Pack
+**Harrison C. – Task 1**
+- Created a safe zone that stops enemies from spawning.
+- Scripts: `SafeZone.cs` and `MobSpawner.cs`
 
-Constantino Frangos: Added --
+**Constantino F. – Task 2 (Assigned)**
 
-Comp Reposit
+**Erika B. – Task 3**
+- Created three custom cat NPCs with unique dialogue that appears when the player approaches.
+- Script: `NPCDialogue.cs`
+
+## Playthrough Video
+https://youtu.be/rj__YJRzoik
